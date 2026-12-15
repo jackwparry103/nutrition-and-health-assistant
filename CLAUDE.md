@@ -287,3 +287,17 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
     single-measure figure above. Tequila, Jägerbomb and other shot are singles.
   - Work out the night's kcal from counts, sizes and notes, log it as `alcoholKcal` on that day in `data/log.json`, and
     write `kcal` (and an optional short `claudeNote`) back onto the night's doc so it shows in his app.
+- **Food Log** (https://claude.ai/artifact/Ez6rLiRcUNbXFRTpAzzorV), slug `713fcd96-f06d-4a94-a263-84dda53e1886`.
+  Added 15 Dec at Jack's request: he logs food here (photos + notes, like a chat) instead of sending photos in chat.
+  The app asks Claude for each estimate using the photo rules above, and shows calories left, macros and a one-line tip.
+  - Collection `entries`, one doc per entry: `date` (food before 4 am counts toward the day before), `t`, `text` (his
+    note), `photos` (asset ids), `status` (`done`, `estimating`, `waiting`, `error`), `items` [{what, kcal, protein,
+    carbs, fat, source}], totals `kcal` `protein` `carbs` `fat`, `question`, `corrections`.
+  - Collection `days`, one doc per date: `plan` (eating out / drinks he told it about), `advice`, `insight`.
+  - Doc `settings/current`: `dailyKcal`, `protein`, `proteinMin`, `proteinMax`, `fat`. **Whenever the daily number
+    changes, update this doc too**, or the app shows the wrong number.
+  - Copy each day's `done` entries into `days[].items` in `data/log.json` (source `food log`), add the alcohol, and
+    close the day as above. Treat the app's estimates as the day's numbers; don't re-estimate them unless he asks.
+  - Entries with `status` `waiting` or `error` weren't estimated: read the photos with `read_asset`, estimate them,
+    and write `items`, totals and `status: "done"` back onto the entry.
+  - He may still send photos in chat; log those to `data/log.json` as before, and don't count anything twice.
