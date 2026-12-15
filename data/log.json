@@ -1,0 +1,22 @@
+{
+  "method": "one number daily; cut 200 weekly until 0.25-0.5 kg/week, then hold",
+  "start": {
+    "weekEnding": "2026-12-21",
+    "kg": 86.55,
+    "provisional": true,
+    "note": "Provisional: first weigh-in, 15 Dec. Replace with the 7-day average of his first full week of weigh-ins (15-21 Dec)."
+  },
+  "dailyKcal": 2750,
+  "dailyKcalHistory": [
+    { "date": "2026-12-15", "kcal": 2750, "reason": "start, formula at 84.55 kg (86.55 - 2) / 33 km = 2,750.5" }
+  ],
+  "phase": "finding the level",
+  "days": [],
+  "meals": [],
+  "weighIns": [
+    { "date": "2026-12-15", "kg": 86.55 }
+  ],
+  "waist": [],
+  "weeks": [],
+  "updated": "2026-12-15"
+}
