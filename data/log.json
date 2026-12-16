@@ -8,15 +8,310 @@
   },
   "dailyKcal": 2750,
   "dailyKcalHistory": [
-    { "date": "2026-12-15", "kcal": 2750, "reason": "start, formula at 84.55 kg (86.55 - 2) / 33 km = 2,750.5" }
+    {
+      "date": "2026-12-15",
+      "kcal": 2750,
+      "reason": "start, formula at 84.55 kg (86.55 - 2) / 33 km = 2,750.5"
+    }
   ],
   "phase": "finding the level",
-  "days": [],
-  "meals": [],
+  "days": [
+    {
+      "date": "2026-12-15",
+      "foodKcal": 2280,
+      "alcoholKcal": 0,
+      "kcal": 2280,
+      "protein": 132,
+      "carbs": 272,
+      "fat": 74,
+      "alcohol_units": 0,
+      "complete": true,
+      "overBalanceAfter": 0,
+      "notes": "First day (logging from 14:11). Football day. 470 under; balance stays 0.",
+      "items": [
+        {
+          "time": "14:11",
+          "what": "Warburtons wholemeal bread, 3 slices",
+          "kcal": 255,
+          "protein": 12,
+          "carbs": 42,
+          "fat": 3,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "14:11",
+          "what": "Butter, 3 thin spreads",
+          "kcal": 150,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 17,
+          "source": "food log (note)"
+        },
+        {
+          "time": "14:11",
+          "what": "Graham's Protein 25 pouch",
+          "kcal": 150,
+          "protein": 25,
+          "carbs": 20,
+          "fat": 0,
+          "source": "food log (label)"
+        },
+        {
+          "time": "14:16",
+          "what": "Shell pasta leftovers, ~300 g cooked",
+          "kcal": 470,
+          "protein": 16,
+          "carbs": 92,
+          "fat": 3,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "14:16",
+          "what": "Passata with chicken, ~300 g (no oil)",
+          "kcal": 300,
+          "protein": 30,
+          "carbs": 20,
+          "fat": 10,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "15:35",
+          "what": "Apples, 2 small",
+          "kcal": 155,
+          "protein": 1,
+          "carbs": 38,
+          "fat": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "20:02",
+          "what": "High protein noodles, 1/4 packet",
+          "kcal": 170,
+          "protein": 10,
+          "carbs": 29,
+          "fat": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "20:02",
+          "what": "Chicken + pepper in peanut butter & soy, 1/3 pan",
+          "kcal": 340,
+          "protein": 35,
+          "carbs": 9,
+          "fat": 18,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "20:02",
+          "what": "Cooking oil, 1 tbsp",
+          "kcal": 120,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 14,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "21:38",
+          "what": "Gullón Zero choc digestives, 3",
+          "kcal": 105,
+          "protein": 2,
+          "carbs": 15,
+          "fat": 4,
+          "source": "food log (label)"
+        },
+        {
+          "time": "22:55",
+          "what": "Cadbury Heroes Dairy Milk, 1",
+          "kcal": 65,
+          "protein": 1,
+          "carbs": 7,
+          "fat": 4,
+          "source": "food log (note)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "foodKcal": 2918,
+      "alcoholKcal": 0,
+      "kcal": 2918,
+      "protein": 192,
+      "carbs": 246,
+      "fat": 120,
+      "alcohol_units": 0,
+      "complete": false,
+      "overBalanceAfter": 168,
+      "notes": "Open: synced mid-evening, close next session.",
+      "items": [
+        {
+          "time": "07:59",
+          "what": "Warburtons wholemeal toast, 2 slices",
+          "kcal": 170,
+          "protein": 8,
+          "carbs": 28,
+          "fat": 2,
+          "source": "food log (note)"
+        },
+        {
+          "time": "07:59",
+          "what": "Butter, 2 thin spreads",
+          "kcal": 100,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 11,
+          "source": "food log (note)"
+        },
+        {
+          "time": "09:50",
+          "what": "Chicken breasts, 2 (~350 g raw), no oil",
+          "kcal": 420,
+          "protein": 80,
+          "carbs": 0,
+          "fat": 7,
+          "source": "food log (note)"
+        },
+        {
+          "time": "09:50",
+          "what": "Fajita seasoning + sweet chilli sauce",
+          "kcal": 90,
+          "protein": 1,
+          "carbs": 20,
+          "fat": 0,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "09:54",
+          "what": "Asda high protein wraps, 1.5",
+          "kcal": 255,
+          "protein": 15,
+          "carbs": 36,
+          "fat": 6,
+          "source": "food log (note)"
+        },
+        {
+          "time": "12:19",
+          "what": "Around Noon chicken tikka flatbread",
+          "kcal": 426,
+          "protein": 20,
+          "carbs": 41,
+          "fat": 18,
+          "source": "food log (label)"
+        },
+        {
+          "time": "12:19",
+          "what": "Flat white, regular, whole milk",
+          "kcal": 120,
+          "protein": 6,
+          "carbs": 9,
+          "fat": 6,
+          "source": "food log (note)"
+        },
+        {
+          "time": "16:12",
+          "what": "Müller Myprotein chocolate pot, 200 g",
+          "kcal": 172,
+          "protein": 21,
+          "carbs": 9,
+          "fat": 5,
+          "source": "food log (label)"
+        },
+        {
+          "time": "17:18",
+          "what": "Gullón Zero choc digestives, 3",
+          "kcal": 105,
+          "protein": 2,
+          "carbs": 15,
+          "fat": 4,
+          "source": "food log (label)"
+        },
+        {
+          "time": "19:13",
+          "what": "Oven chips, ~150 g",
+          "kcal": 300,
+          "protein": 4,
+          "carbs": 46,
+          "fat": 11,
+          "source": "food log (note)"
+        },
+        {
+          "time": "19:13",
+          "what": "Pork sausages, 3",
+          "kcal": 330,
+          "protein": 16,
+          "carbs": 6,
+          "fat": 27,
+          "source": "food log (note)"
+        },
+        {
+          "time": "19:13",
+          "what": "Battered chicken balls, 3",
+          "kcal": 430,
+          "protein": 19,
+          "carbs": 36,
+          "fat": 23,
+          "source": "food log (note)"
+        }
+      ]
+    }
+  ],
+  "meals": [
+    {
+      "name": "Warburtons wholemeal bread/toast, per slice",
+      "kcal": 85,
+      "protein": 4
+    },
+    {
+      "name": "Butter, thin spread",
+      "kcal": 50,
+      "protein": 0
+    },
+    {
+      "name": "Graham's Protein 25 pouch",
+      "kcal": 150,
+      "protein": 25
+    },
+    {
+      "name": "Chicken breasts, 2 (~350 g raw), no oil",
+      "kcal": 420,
+      "protein": 80
+    },
+    {
+      "name": "Asda high protein wrap, 1",
+      "kcal": 170,
+      "protein": 10
+    },
+    {
+      "name": "Around Noon chicken tikka flatbread",
+      "kcal": 426,
+      "protein": 20
+    },
+    {
+      "name": "Flat white, regular, whole milk",
+      "kcal": 120,
+      "protein": 6
+    },
+    {
+      "name": "Müller Myprotein chocolate pot, 200 g",
+      "kcal": 172,
+      "protein": 21
+    },
+    {
+      "name": "Gullón Zero choc digestives, 3",
+      "kcal": 105,
+      "protein": 2
+    }
+  ],
   "weighIns": [
-    { "date": "2026-12-15", "kg": 86.55 }
+    {
+      "date": "2026-12-15",
+      "kg": 86.55
+    },
+    {
+      "date": "2026-12-16",
+      "kg": 86.1
+    }
   ],
   "waist": [],
   "weeks": [],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
