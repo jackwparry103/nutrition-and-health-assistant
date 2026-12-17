@@ -139,9 +139,9 @@
       "carbs": 246,
       "fat": 120,
       "alcohol_units": 0,
-      "complete": false,
+      "complete": true,
       "overBalanceAfter": 168,
-      "notes": "Open: synced mid-evening, close next session.",
+      "notes": "Closed 17 Dec. Last food 19:13 (chips, sausages, battered chicken balls = 1,060 of it). 168 over; week balance +168. Müller pot question unanswered, logged as the whole pot.",
       "items": [
         {
           "time": "07:59",
@@ -252,6 +252,18 @@
           "source": "food log (note)"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "foodKcal": 0,
+      "alcoholKcal": 0,
+      "kcal": 0,
+      "protein": 0,
+      "alcohol_units": 0,
+      "complete": false,
+      "overBalanceAfter": 168,
+      "notes": "Open. Thursday key run rested (decided with running coach), gym only. Reason not yet given: niggle/ill/tired would trigger the +200 back-off.",
+      "items": []
     }
   ],
   "meals": [
@@ -309,9 +321,13 @@
     {
       "date": "2026-12-16",
       "kg": 86.1
+    },
+    {
+      "date": "2026-12-17",
+      "kg": 86.35
     }
   ],
   "waist": [],
   "weeks": [],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
