@@ -255,14 +255,146 @@
     },
     {
       "date": "2026-12-17",
+      "foodKcal": 2494,
+      "alcoholKcal": 0,
+      "kcal": 2494,
+      "protein": 168,
+      "alcohol_units": 0,
+      "complete": true,
+      "overBalanceAfter": 0,
+      "notes": "Closed 18 Dec. 256 under; week balance +168 -> 0. Thursday key run rested (decided with running coach); reason not yet given. Lower gym down: trap bar 100 x 5/2/5 (was 110 x 5/5/8 on 10 Dec), step-ups cut to 2 sets, ham curl 10s (was 12s). One session, not yet the two-session back-off trigger. Coco Pops milk question unanswered (<150 kcal).",
+      "items": [
+        {
+          "time": "09:41",
+          "what": "Warburtons wholemeal toast, 3 slices",
+          "kcal": 255,
+          "protein": 12,
+          "carbs": 42,
+          "fat": 3,
+          "source": "food log (note)"
+        },
+        {
+          "time": "09:41",
+          "what": "Butter, 3 thin spreads",
+          "kcal": 150,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 17,
+          "source": "food log (note)"
+        },
+        {
+          "time": "11:51",
+          "what": "Beef chilli: 5% mince ~325 g raw, no oil",
+          "kcal": 419,
+          "protein": 71,
+          "carbs": 0,
+          "fat": 15,
+          "source": "food log (label)"
+        },
+        {
+          "time": "11:51",
+          "what": "Rice, 80 g dry",
+          "kcal": 280,
+          "protein": 6,
+          "carbs": 62,
+          "fat": 1,
+          "source": "food log (note)"
+        },
+        {
+          "time": "11:51",
+          "what": "Chopped tomatoes, kidney beans, puree, half pot",
+          "kcal": 208,
+          "protein": 13,
+          "carbs": 29,
+          "fat": 2,
+          "source": "food log (label)"
+        },
+        {
+          "time": "11:53",
+          "what": "Spiced biscuit, 1",
+          "kcal": 40,
+          "protein": 0,
+          "carbs": 6,
+          "fat": 2,
+          "source": "food log (note)"
+        },
+        {
+          "time": "14:28",
+          "what": "Chilli mix (mince + beans), ~170 g",
+          "kcal": 180,
+          "protein": 25,
+          "carbs": 9,
+          "fat": 5,
+          "source": "food log (note)"
+        },
+        {
+          "time": "14:53",
+          "what": "Cadbury Dairy Milk Little Bar",
+          "kcal": 96,
+          "protein": 1,
+          "carbs": 11,
+          "fat": 5,
+          "source": "food log (label)"
+        },
+        {
+          "time": "14:54",
+          "what": "Sunshine Blue Blast sweets, 4",
+          "kcal": 105,
+          "protein": 2,
+          "carbs": 24,
+          "fat": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "19:34",
+          "what": "Maki sushi, 4 pieces + soy",
+          "kcal": 130,
+          "protein": 5,
+          "carbs": 24,
+          "fat": 1,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "20:05",
+          "what": "Coco Pops Chocos, a fistful dry (~35 g)",
+          "kcal": 135,
+          "protein": 2,
+          "carbs": 28,
+          "fat": 2,
+          "source": "food log (note)"
+        },
+        {
+          "time": "21:38",
+          "what": "Instant noodles, 85 g packet",
+          "kcal": 392,
+          "protein": 9,
+          "carbs": 51,
+          "fat": 17,
+          "source": "food log (label)"
+        },
+        {
+          "time": "22:14",
+          "what": "Myprotein Clear Whey, 1 scoop",
+          "kcal": 104,
+          "protein": 22,
+          "carbs": 1,
+          "fat": 0,
+          "source": "food log (note)"
+        }
+      ],
+      "carbs": 287,
+      "fat": 70
+    },
+    {
+      "date": "2026-12-18",
       "foodKcal": 0,
       "alcoholKcal": 0,
       "kcal": 0,
       "protein": 0,
       "alcohol_units": 0,
       "complete": false,
-      "overBalanceAfter": 168,
-      "notes": "Open. Thursday key run rested (decided with running coach), gym only. Reason not yet given: niggle/ill/tired would trigger the +200 back-off.",
+      "overBalanceAfter": 0,
+      "notes": "Open. Poker night planned: 'a good few whiskeys' (doubles) and maybe beers. Upper B: barbell row swapped for chest-supported row.",
       "items": []
     }
   ],
@@ -325,9 +457,13 @@
     {
       "date": "2026-12-17",
       "kg": 86.35
+    },
+    {
+      "date": "2026-12-18",
+      "kg": 85.7
     }
   ],
   "waist": [],
   "weeks": [],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
