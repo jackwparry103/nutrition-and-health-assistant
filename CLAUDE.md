@@ -283,6 +283,11 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
 - **Alcohol Tracker** (https://claude.ai/artifact/QJaKRfv5dGJHjjsD179VeS), slug `bcb65db3-67b2-43f1-b8a7-4641a1a2b60b`.
   - Collection `nights`, one doc per night, keyed by the evening's date (drinks before 6 am belong to the night before):
     `counts`, `sizes`, `units`, `taps` (each drink with its time), `notes` (mixers, oddities).
+  - Since 18 Dec every tap saves straight away, so a night's doc can be in progress: `done` is true once he presses
+    I'm done. `kcalEst` / `carbsEst` are the app's rough figures (pint 230, double + full-sugar mixer 190, double
+    whiskey 110, etc.); your `kcal` replaces them once you check the night.
+  - The Food Log shows this tracker inside it (compact mode) and gets each night's drinks from it, so drinks fill the
+    Food Log's bars. A night counts toward the Food Log day with the same date.
   - Vodka, gin, rum and whiskey taps are **doubles** (50 ml, 2 units), so a double and mixer is ~160–260 kcal, not the
     single-measure figure above. Tequila, Jägerbomb and other shot are singles.
   - Work out the night's kcal from counts, sizes and notes, log it as `alcoholKcal` on that day in `data/log.json`, and
@@ -293,11 +298,15 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
   - Collection `entries`, one doc per entry: `date` (food before 4 am counts toward the day before), `t`, `text` (his
     note), `photos` (asset ids), `status` (`done`, `estimating`, `waiting`, `error`), `items` [{what, kcal, protein,
     carbs, fat, source}], totals `kcal` `protein` `carbs` `fat`, `question`, `corrections`.
-  - Collection `days`, one doc per date: `plan` (eating out / drinks he told it about), `advice`, `insight`.
+  - Collection `days`, one doc per date: `plan` (eating out / drinks he told it about), `advice`, `insight`,
+    `planParts` [{what, kind: drink|food, kcal, protein, carbs, fat}] (what the plan is expected to add: shown as blue
+    "planned" bars), `planCovered` (indices of planned food already logged), `qa` [{q, a, t}] (his "Ask Claude"
+    questions and the app's answers; read them, they can carry back-off or red-flag signals).
   - Doc `settings/current`: `dailyKcal`, `protein`, `proteinMin`, `proteinMax`, `fat`. **Whenever the daily number
     changes, update this doc too**, or the app shows the wrong number.
   - Copy each day's `done` entries into `days[].items` in `data/log.json` (source `food log`), add the alcohol, and
     close the day as above. Treat the app's estimates as the day's numbers; don't re-estimate them unless he asks.
   - Entries with `status` `waiting` or `error` weren't estimated: read the photos with `read_asset`, estimate them,
-    and write `items`, totals and `status: "done"` back onto the entry.
+    and write `items`, totals and `status: "done"` back onto the entry. An entry stuck on `estimating` for more than a few
+    minutes that already has sensible `items` (e.g. after a correction) just needs `status: "done"`.
   - He may still send photos in chat; log those to `data/log.json` as before, and don't count anything twice.
