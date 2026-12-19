@@ -286,8 +286,11 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
   - Since 18 Dec every tap saves straight away, so a night's doc can be in progress: `done` is true once he presses
     I'm done. `kcalEst` / `carbsEst` are the app's rough figures (pint 230, double + full-sugar mixer 190, double
     whiskey 110, etc.); your `kcal` replaces them once you check the night.
-  - The Food Log shows this tracker inside it (compact mode) and gets each night's drinks from it, so drinks fill the
-    Food Log's bars. A night counts toward the Food Log day with the same date.
+  - The Food Log shows this tracker inside it (compact mode) and gets each night's drinks from it (counts, kcal, first
+    tap time), so drinks fill the Food Log's bars. A night counts toward the Food Log day with the same date.
+  - Drink keys: `beer` is a pint, `bottle` a 330 ml bottled beer (added 19 Dec; he usually drinks bottles).
+  - **The Food Log learns from these nights** (added 19 Dec at Jack's request), so keep them accurate: when his notes say
+    the tap was wrong (e.g. "beers were bottles"), fix `counts` and `taps` on the night as well as writing `kcal`.
   - Vodka, gin, rum and whiskey taps are **doubles** (50 ml, 2 units), so a double and mixer is ~160–260 kcal, not the
     single-measure figure above. Tequila, Jägerbomb and other shot are singles.
   - Work out the night's kcal from counts, sizes and notes, log it as `alcoholKcal` on that day in `data/log.json`, and
@@ -299,9 +302,16 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
     note), `photos` (asset ids), `status` (`done`, `estimating`, `waiting`, `error`), `items` [{what, kcal, protein,
     carbs, fat, source}], totals `kcal` `protein` `carbs` `fat`, `question`, `corrections`.
   - Collection `days`, one doc per date: `plan` (eating out / drinks he told it about), `advice`, `insight`,
-    `planParts` [{what, kind: drink|food, kcal, protein, carbs, fat}] (what the plan is expected to add: shown as blue
-    "planned" bars), `planCovered` (indices of planned food already logged), `qa` [{q, a, t}] (his "Ask Claude"
+    `planParts` [{what, kind: drink|food|afterfood, kcal, protein, carbs, fat}] (what the plan is expected to add: shown
+    as blue "planned" bars), `planCovered` (indices of planned food already logged), `qa` [{q, a, t}] (his "Ask Claude"
     questions and the app's answers; read them, they can carry back-off or red-flag signals).
+  - **Learning from drinking nights** (added 19 Dec at Jack's request, "auto improve over time"): every time he makes
+    a plan, the app recalculates from the last 30 nights with drinks (newest weighted most, 0.85 per night back):
+    his average count of each drink he names, drinks kcal per night, food eaten after the first drink of the night
+    (he gets hungry once drinking), and how each past plan compared with what actually happened. Plans with drinks
+    use his own averages and add an `afterfood` part ("Food after you start drinking"), which shrinks as he logs food
+    after that night's first drink. The drinks section shows what it has learned. In Sunday reviews, mention whether
+    drinking nights are getting bigger, and if after-drinking food keeps growing, treat it as a binge-restrict flag.
   - Doc `settings/current`: `dailyKcal`, `protein`, `proteinMin`, `proteinMax`, `fat`. **Whenever the daily number
     changes, update this doc too**, or the app shows the wrong number.
   - Copy each day's `done` entries into `days[].items` in `data/log.json` (source `food log`), add the alcohol, and
