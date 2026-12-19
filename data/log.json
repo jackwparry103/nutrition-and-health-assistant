@@ -387,15 +387,81 @@
     },
     {
       "date": "2026-12-18",
-      "foodKcal": 0,
-      "alcoholKcal": 0,
-      "kcal": 0,
-      "protein": 0,
-      "alcohol_units": 0,
-      "complete": false,
-      "overBalanceAfter": 0,
-      "notes": "Open. Poker night planned: 'a good few whiskeys' (doubles) and maybe beers; app plan = 5 double whiskeys + 2 pints (~1,010 kcal). Upper B: barbell row swapped for wide-grip chest-supported row. 11:21 chicken/turkey chilli entry was stuck on 'estimating' with valid 60% items; set to done 13:16.",
-      "items": []
+      "foodKcal": 2264,
+      "alcoholKcal": 1240,
+      "kcal": 3504,
+      "protein": 212,
+      "alcohol_units": 18.4,
+      "complete": true,
+      "overBalanceAfter": 754,
+      "notes": "Closed 19 Dec. Poker night: 6 double whiskeys + 4 x 330 ml bottled beer = ~1,240 kcal, 18.4 units (app first counted beers as pints: 1,580 / 21.2u; corrected). Total 3,504, 754 over; week balance 0 -> +754. No low day available (Sat is before the long run, Sun not allowed; resets Sun night). Late drinking-food 552 kcal (snacks 01:09, shake 03:25). Last drink 02:05, up past 03:25. Upper B: barbell row swapped for wide-grip chest-supported row.",
+      "items": [
+        {
+          "time": "09:25",
+          "what": "Warburtons Danish white bread, 2 slices",
+          "kcal": 124,
+          "protein": 5,
+          "carbs": 24,
+          "fat": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "09:25",
+          "what": "Butter, 2 thin spreads",
+          "kcal": 100,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 11,
+          "source": "food log (note)"
+        },
+        {
+          "time": "11:21",
+          "what": "Chicken + turkey mince chilli with lentils, beans, rice (60% of pot)",
+          "kcal": 1264,
+          "protein": 164,
+          "carbs": 96,
+          "fat": 17,
+          "source": "food log (note)"
+        },
+        {
+          "time": "15:57",
+          "what": "Warburtons Danish white toast, 2 slices",
+          "kcal": 124,
+          "protein": 5,
+          "carbs": 24,
+          "fat": 1,
+          "source": "food log (note)"
+        },
+        {
+          "time": "15:57",
+          "what": "Butter, 2 thin spreads",
+          "kcal": 100,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 11,
+          "source": "food log (note)"
+        },
+        {
+          "time": "01:09",
+          "what": "Bacon-flavour rasher snacks, ~1/3 of two share bags",
+          "kcal": 360,
+          "protein": 5,
+          "carbs": 46,
+          "fat": 17,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "03:25",
+          "what": "UFIT protein milkshake, 2/3 of 500 ml",
+          "kcal": 192,
+          "protein": 33,
+          "carbs": 12,
+          "fat": 1,
+          "source": "food log (label)"
+        }
+      ],
+      "carbs": 246,
+      "fat": 59
     }
   ],
   "meals": [
@@ -465,5 +531,5 @@
   ],
   "waist": [],
   "weeks": [],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
