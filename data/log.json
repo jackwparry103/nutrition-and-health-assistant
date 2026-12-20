@@ -462,6 +462,75 @@
       ],
       "carbs": 246,
       "fat": 59
+    },
+    {
+      "date": "2026-12-19",
+      "foodKcal": 3457,
+      "alcoholKcal": 0,
+      "kcal": 3457,
+      "protein": 103,
+      "alcohol_units": 0,
+      "complete": true,
+      "overBalanceAfter": 1461,
+      "notes": "Closed 20 Dec. 707 over; week balance +754 -> +1,461 (resets tonight, no low day possible: Sat before the long run, Sun not allowed). Protein 103 g (under 140). ~915 kcal of chocolate (4 bars incl. 2 'accidentally'); he asked in the app whether he'd be told off. Watch for a binge-restrict pattern. Nothing logged after 17:43; assumed complete.",
+      "items": [
+        {
+          "time": "11:52",
+          "what": "Gullon Zero Slimms milk choc digestives, 2 biscuits",
+          "kcal": 70,
+          "protein": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "11:52",
+          "what": "UFIT strawberry protein shake, last quarter of 500 ml",
+          "kcal": 72,
+          "protein": 12,
+          "source": "food log (note)"
+        },
+        {
+          "time": "13:14",
+          "what": "GnG Mexican fajita wrap, 235 g",
+          "kcal": 665,
+          "protein": 15,
+          "source": "food log (label)"
+        },
+        {
+          "time": "13:32",
+          "what": "Cheese & onion crispy potato snack, 54 g",
+          "kcal": 241,
+          "protein": 3,
+          "source": "food log (label)"
+        },
+        {
+          "time": "14:08",
+          "what": "Huel ready-to-drink chocolate, 500 ml",
+          "kcal": 400,
+          "protein": 20,
+          "source": "food log (label)"
+        },
+        {
+          "time": "14:48",
+          "what": "Cadbury Dairy Milk 56 g bar + 2 small chunks",
+          "kcal": 339,
+          "protein": 5,
+          "source": "food log (label)"
+        },
+        {
+          "time": "17:31",
+          "what": "Stuffed crust pepperoni pizza, 7/8 of 490 g",
+          "kcal": 1094,
+          "protein": 39,
+          "source": "food log (label)"
+        },
+        {
+          "time": "17:43",
+          "what": "Cadbury Dairy Milk, 2 more 56 g bars",
+          "kcal": 576,
+          "protein": 8,
+          "source": "food log (label)"
+        }
+      ]
     }
   ],
   "meals": [
@@ -531,9 +600,31 @@
     {
       "date": "2026-12-19",
       "kg": 84.65
+    },
+    {
+      "date": "2026-12-20",
+      "kg": 85.1
     }
   ],
-  "waist": [],
-  "weeks": [],
-  "updated": "2026-12-19"
+  "waist": [
+    {
+      "date": "2026-12-20",
+      "cm": 94.0,
+      "note": "Read by Claude from the tape photo at the end tab, +/-1 cm. Tape sat ~2 cm below the belly button, so treat as a rough baseline."
+    }
+  ],
+  "weeks": [
+    {
+      "weekEnding": "2026-12-20",
+      "avgKg": 85.74,
+      "waistCm": 94.0,
+      "avgKcal": 2931,
+      "avgProtein": 161,
+      "daysLogged": 5,
+      "weighInsLogged": 6,
+      "change": null,
+      "verdict": "Baseline week (first rate check Sun 3 Jan). Average 181 over the number; weekend 1,461 over (Fri drinks 1,240 kcal / 18.4 units, Sat chocolate). Logged every day including the bad ones."
+    }
+  ],
+  "updated": "2026-12-20"
 }

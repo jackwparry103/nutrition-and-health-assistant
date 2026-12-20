@@ -275,10 +275,19 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
 
 - **Weight Tracker** (https://claude.ai/artifact/T7RDUcZJ86Go7xKxA6C2Fi), slug `d372fda9-8cae-4013-b506-b305117b7be1`.
   - Collection `weighins`, one doc per date (`YYYY-MM-DD`): `kg`, `entered` (the unit he typed), `photo` (asset id of
-    the tape photo, or null), `savedAt`.
+    the front tape photo, or null), `photoSide` (optional mirror side photo), `savedAt`.
   - Copy each weigh-in into `weighIns` in `data/log.json`.
-  - Tape photo: read it with `read_asset`, then write `waistCm` (and an optional short `claudeNote`) back onto that
-    day's doc so it shows in his app, and add it to `waist` in `data/log.json`.
+  - **Waist (added 20 Dec at Jack's request; he isn't confident in his tape technique):**
+    - He types two readings; the app saves `waistReadings` [a, b], their average as `waistCm`, and `waistFrom: "tape"`.
+      It warns him if the two are more than 1 cm apart, or more than 2 cm off a reading from the last 2 weeks.
+    - With a tape photo, the app asks Claude to check his technique and saves `tapeCheck`: `verdict` (good | redo |
+      unclear), `readingCm`, `readingSure`, `checks` {navel, level, back, snug, relaxed, flat, readable: {ok, note}},
+      `tip`. With no typed readings and a sure read, it sets `waistCm` from the photo (`waistFrom: "photo"`).
+    - A Waist card shows the latest reading, the average of the last 3 and the change against readings 3+ weeks earlier.
+    - Tape photo with no `waistCm` or `tapeCheck` (the app couldn't run Claude): read it with `read_asset`, then write
+      `waistCm`, `waistFrom: "photo"` (and an optional short `claudeNote`) back onto that day's doc.
+    - Add each Sunday's `waistCm` to `waist` in `data/log.json`. In the Sunday review, mention a `redo` verdict and
+      prefer typed readings over photo reads.
   - If he sends a weight in chat instead, also write it to the tracker (`source: "claude"`) so the app's 7-day average stays right.
 - **Alcohol Tracker** (https://claude.ai/artifact/QJaKRfv5dGJHjjsD179VeS), slug `bcb65db3-67b2-43f1-b8a7-4641a1a2b60b`.
   - Collection `nights`, one doc per night, keyed by the evening's date (drinks before 6 am belong to the night before):
