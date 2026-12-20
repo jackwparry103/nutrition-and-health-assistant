@@ -323,6 +323,13 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
     drinking nights are getting bigger, and if after-drinking food keeps growing, treat it as a binge-restrict flag.
   - Doc `settings/current`: `dailyKcal`, `protein`, `proteinMin`, `proteinMax`, `fat`. **Whenever the daily number
     changes, update this doc too**, or the app shows the wrong number.
+  - **Drinks typed in the Food Log count (fixed 20 Dec, after it ignored "5 pints, a Baileys americano, some red
+    wine" because it was told drinks only come from the Alcohol Tracker):** they're saved as items with `drink` (a
+    tracker key such as `beer`, `wine`, or `other`), `count` and `units`, and are already in the entry's totals. The app
+    tells the estimator what's already tapped or typed that day, so a "summing up the night" note counts only the extra.
+    A day's drinks = tracker night + Food Log drink items. When closing a day, take `alcoholKcal` / `alcohol_units`
+    from both, and never add the same drink twice. The learning treats a night with only typed drinks like a tracker
+    night (first drink = the earliest entry with a drink in it).
   - Copy each day's `done` entries into `days[].items` in `data/log.json` (source `food log`), add the alcohol, and
     close the day as above. Treat the app's estimates as the day's numbers; don't re-estimate them unless he asks.
   - Entries with `status` `waiting` or `error` weren't estimated: read the photos with `read_asset`, estimate them,
