@@ -745,7 +745,8 @@
       "daysLogged": 6,
       "weighInsLogged": 6,
       "change": null,
-      "verdict": "Baseline week (first rate check Sun 3 Jan). Averaged 3,110 vs 2,750 (+360/day) over 6 logged days; Fri-Sun 2,717 over (Fri drinks 1,240 kcal, Sat chocolate, Sun 5 pints + extras 1,640 kcal). ~35 units. Logged every day including the bad ones."
+      "verdict": "Baseline week (first rate check Sun 3 Jan). Averaged 3,110 vs 2,750 (+360/day) over 6 logged days; Fri-Sun 2,717 over (Fri drinks 1,240 kcal, Sat chocolate, Sun 5 pints + extras 1,640 kcal). ~35 units. Logged every day including the bad ones. Balance 2,717 over at Sunday night: 1,000 carried into the week of 21 Dec (new carry rule, 21 Dec), 1,717 written off.",
+      "overCarriedOut": 1000
     }
   ],
   "updated": "2026-12-21",

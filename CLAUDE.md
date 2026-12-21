@@ -114,7 +114,12 @@ even mid-search.
   - Add each day's kcal over the number; subtract each day's kcal under it (not below 0).
   - When the balance reaches 500 or more, he may take it off in one lower day.
   - Taking a low day reduces the balance by the amount taken off.
-  - The balance resets to 0 every Sunday night. Leftovers don't carry over; the weekly scale trend handles them.
+  - **Big weeks carry over (added 21 Dec at Jack's request).** The week to 20 Dec ended 2,717 over, and the old Sunday reset
+    left one low day to pay it back. Now:
+    - At Sunday night, if the balance is over 500, the next week starts with it, capped at 1,000. Otherwise it resets to 0.
+    - Anything above 1,000 is written off; the weekly scale trend handles it.
+    - Pay it back on the normal low days (rules below), so the most a week can take off at 2,750 is 900 (2 × 450).
+    - Record the carry as `overCarriedOut` on that week in `weeks`.
   - Show the balance in the per-photo reply when it's above 0, e.g. `Week balance: +320 over`.
 - **Rules for any low day (both kinds above):**
   - Mon or Fri only. Never the day before the Thursday session or a long run, and never on Thu, Sun or a race/checkpoint day.
@@ -122,7 +127,7 @@ even mid-search.
   - Never more than 500 under the number, and never below 2,300.
   - If he can't, let it go. One big day doesn't move the trend. Never add extra running to burn it off.
 - **Watch for a binge–restrict cycle.** Flag it plainly if any of these happen:
-  - overeat → low day happens 3 weeks running
+  - overeat → low day happens 3 weeks running (a low day paying back last week's carried balance counts)
   - overeat days are getting bigger
   - he describes overeating as out of control
   Then stop the low days for a month and say why. If it persists, see Red flags.
@@ -145,7 +150,7 @@ even mid-search.
   "weighIns": [ { "date": "YYYY-MM-DD", "kg": 85.4 } ],
   "waist": [ { "date": "YYYY-MM-DD", "cm": 92.0 } ],
   "weeks": [ { "weekEnding": "YYYY-MM-DD", "avgKg": 85.6, "waistCm": 92.0, "avgKcal": 2960, "avgProtein": 158,
-               "daysLogged": 7, "weighInsLogged": 7, "change": -0.1, "verdict": "on track" } ],
+               "daysLogged": 7, "weighInsLogged": 7, "change": -0.1, "overCarriedOut": 0, "verdict": "on track" } ],
   "updated": "YYYY-MM-DD"
 }
 ```
