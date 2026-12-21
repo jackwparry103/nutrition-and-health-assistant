@@ -535,13 +535,13 @@
     {
       "date": "2026-12-20",
       "foodKcal": 2366,
-      "alcoholKcal": 1585,
-      "kcal": 3951,
+      "alcoholKcal": 1640,
+      "kcal": 4006,
       "protein": 133,
-      "alcohol_units": 15.7,
+      "alcohol_units": 16.7,
       "complete": true,
-      "overBalanceAfter": 2662,
-      "notes": "Closed 21 Dec. 1,201 over; week balance +1,461 -> +2,662, reset Sunday night. Plan was 4 pints, actual 5 pints + half mulled wine + Baileys americano + red wine (amount unconfirmed, counted as 1 glass). The Food Log dropped the typed drinks (it only took drinks from the Alcohol Tracker); fixed 20 Dec and the entries corrected. Food after the first drink (16:50): 137 kcal of snacks. Week units ~34.",
+      "overBalanceAfter": 2717,
+      "notes": "Closed 21 Dec. 1,256 over; week balance +1,461 -> +2,717, reset Sunday night. Plan was 4 pints, actual 5 pints + half mulled wine + Baileys americano + 2 small glasses of red wine (confirmed 21 Dec). The Food Log dropped the typed drinks (it only took drinks from the Alcohol Tracker); fixed 20 Dec and the entries corrected. Food after the first drink (16:50): 137 kcal of snacks. Week units ~35.",
       "items": [
         {
           "time": "10:20",
@@ -643,8 +643,8 @@
         },
         {
           "time": "22:47",
-          "what": "Red wine, 1 x 175 ml (alcohol; amount unconfirmed)",
-          "kcal": 160,
+          "what": "Red wine, 2 small glasses (250 ml) (alcohol)",
+          "kcal": 215,
           "protein": 0,
           "source": "food log (note)"
         }
@@ -740,13 +740,20 @@
       "weekEnding": "2026-12-20",
       "avgKg": 85.74,
       "waistCm": 94.0,
-      "avgKcal": 3101,
+      "avgKcal": 3110,
       "avgProtein": 157,
       "daysLogged": 6,
       "weighInsLogged": 6,
       "change": null,
-      "verdict": "Baseline week (first rate check Sun 3 Jan). Averaged 3,101 vs 2,750 (+351/day) over 6 logged days; Fri-Sun 2,662 over (Fri drinks 1,240 kcal, Sat chocolate, Sun 5 pints + extras 1,585 kcal). ~34 units. Logged every day including the bad ones."
+      "verdict": "Baseline week (first rate check Sun 3 Jan). Averaged 3,110 vs 2,750 (+360/day) over 6 logged days; Fri-Sun 2,717 over (Fri drinks 1,240 kcal, Sat chocolate, Sun 5 pints + extras 1,640 kcal). ~35 units. Logged every day including the bad ones."
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-21",
+  "trainingFlags": [
+    {
+      "date": "2026-12-16",
+      "what": "Wednesday easy run felt really heavy; Thursday 17 Dec session skipped because of it (told Claude 21 Dec). Lower gym on 17 Dec also dropped (trap bar 110 -> 100).",
+      "action": "Back-off (+200) not applied, Jack's call on 21 Dec: the week averaged ~3,110 vs 2,750, so the number wasn't limiting what he ate, and the heavy run came the day after the one low day (15 Dec, 2,280). Fix is fuelling around runs instead: no day under the number before a run, carbs 2-3 h before. If a run feels heavy again while intake is near the number, apply the +200 straight away."
+    }
+  ]
 }
