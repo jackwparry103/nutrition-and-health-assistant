@@ -2,9 +2,9 @@
   "method": "one number daily; cut 200 weekly until 0.25-0.5 kg/week, then hold",
   "start": {
     "weekEnding": "2026-12-21",
-    "kg": 86.55,
-    "provisional": true,
-    "note": "Provisional: first weigh-in, 15 Dec. Replace with the 7-day average of his first full week of weigh-ins (15-21 Dec)."
+    "kg": 85.76,
+    "provisional": false,
+    "note": "7-day average of the first full week of weigh-ins, 15-21 Dec. maintenance(start-2, 33 km) = ~2,738, rounds to 2,750, so the number is unchanged."
   },
   "dailyKcal": 2750,
   "dailyKcalHistory": [
@@ -531,6 +531,124 @@
           "source": "food log (label)"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "foodKcal": 2366,
+      "alcoholKcal": 1585,
+      "kcal": 3951,
+      "protein": 133,
+      "alcohol_units": 15.7,
+      "complete": true,
+      "overBalanceAfter": 2662,
+      "notes": "Closed 21 Dec. 1,201 over; week balance +1,461 -> +2,662, reset Sunday night. Plan was 4 pints, actual 5 pints + half mulled wine + Baileys americano + red wine (amount unconfirmed, counted as 1 glass). The Food Log dropped the typed drinks (it only took drinks from the Alcohol Tracker); fixed 20 Dec and the entries corrected. Food after the first drink (16:50): 137 kcal of snacks. Week units ~34.",
+      "items": [
+        {
+          "time": "10:20",
+          "what": "Warburtons Original Crumpets, 2",
+          "kcal": 194,
+          "protein": 6,
+          "source": "food log (label)"
+        },
+        {
+          "time": "10:20",
+          "what": "Butter, 2 spreads",
+          "kcal": 100,
+          "protein": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "13:38",
+          "what": "Chicken breast, 2 (about 330 g raw) with chilli and spices",
+          "kcal": 390,
+          "protein": 72,
+          "source": "food log (note)"
+        },
+        {
+          "time": "13:38",
+          "what": "Cooking oil, 1 tbsp",
+          "kcal": 120,
+          "protein": 0,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "13:38",
+          "what": "Rowan Hill high-protein tortilla wrap, 1",
+          "kcal": 190,
+          "protein": 10,
+          "source": "food log (note)"
+        },
+        {
+          "time": "16:50",
+          "what": "PizzaExpress American, extra pepperoni",
+          "kcal": 950,
+          "protein": 36,
+          "source": "food log (label)"
+        },
+        {
+          "time": "16:50",
+          "what": "Dough balls with garlic butter, half a shared portion",
+          "kcal": 225,
+          "protein": 6,
+          "source": "food log (label)"
+        },
+        {
+          "time": "16:50",
+          "what": "Extra garlic butter and pizza oil",
+          "kcal": 60,
+          "protein": 0,
+          "source": "food log (photo)"
+        },
+        {
+          "time": "16:50",
+          "what": "Pint of beer with dinner (alcohol)",
+          "kcal": 230,
+          "protein": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "22:45",
+          "what": "Ready salted teddy potato snack, 13 g",
+          "kcal": 66,
+          "protein": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "22:45",
+          "what": "KP prawn cocktail tapioca snack, 13 g",
+          "kcal": 71,
+          "protein": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "22:47",
+          "what": "Pints of beer, 4 more (alcohol)",
+          "kcal": 920,
+          "protein": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "22:47",
+          "what": "Mulled wine, half a glass (alcohol)",
+          "kcal": 110,
+          "protein": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "22:47",
+          "what": "Baileys americano, 50 ml Baileys (alcohol)",
+          "kcal": 165,
+          "protein": 1,
+          "source": "food log (note)"
+        },
+        {
+          "time": "22:47",
+          "what": "Red wine, 1 x 175 ml (alcohol; amount unconfirmed)",
+          "kcal": 160,
+          "protein": 0,
+          "source": "food log (note)"
+        }
+      ]
     }
   ],
   "meals": [
@@ -604,6 +722,10 @@
     {
       "date": "2026-12-20",
       "kg": 85.1
+    },
+    {
+      "date": "2026-12-21",
+      "kg": 85.85
     }
   ],
   "waist": [
@@ -618,13 +740,13 @@
       "weekEnding": "2026-12-20",
       "avgKg": 85.74,
       "waistCm": 94.0,
-      "avgKcal": 2931,
-      "avgProtein": 161,
-      "daysLogged": 5,
+      "avgKcal": 3101,
+      "avgProtein": 157,
+      "daysLogged": 6,
       "weighInsLogged": 6,
       "change": null,
-      "verdict": "Baseline week (first rate check Sun 3 Jan). Average 181 over the number; weekend 1,461 over (Fri drinks 1,240 kcal / 18.4 units, Sat chocolate). Logged every day including the bad ones."
+      "verdict": "Baseline week (first rate check Sun 3 Jan). Averaged 3,101 vs 2,750 (+351/day) over 6 logged days; Fri-Sun 2,662 over (Fri drinks 1,240 kcal, Sat chocolate, Sun 5 pints + extras 1,585 kcal). ~34 units. Logged every day including the bad ones."
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }

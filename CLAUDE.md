@@ -330,6 +330,9 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
     A day's drinks = tracker night + Food Log drink items. When closing a day, take `alcoholKcal` / `alcohol_units`
     from both, and never add the same drink twice. The learning treats a night with only typed drinks like a tracker
     night (first drink = the earliest entry with a drink in it).
+  - **Mic button (added 21 Dec at Jack's request):** next to send, it turns speech into the note. It uses Claude's
+    `dictation` capability where that exists (Chrome, desktop app), then the browser's speech recognition, and
+    otherwise focuses the box and tells him to use the phone keyboard's microphone key (the likely path in the iPhone app).
   - Copy each day's `done` entries into `days[].items` in `data/log.json` (source `food log`), add the alcohol, and
     close the day as above. Treat the app's estimates as the day's numbers; don't re-estimate them unless he asks.
   - Entries with `status` `waiting` or `error` weren't estimated: read the photos with `read_asset`, estimate them,
