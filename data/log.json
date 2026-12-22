@@ -649,6 +649,68 @@
           "source": "food log (note)"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "foodKcal": 4500,
+      "alcoholKcal": 460,
+      "kcal": 4960,
+      "protein": 241,
+      "alcohol_units": 4.6,
+      "complete": true,
+      "overBalanceAfter": 3210,
+      "notes": "Closed 22 Dec. 2,210 over; week balance +1,000 carried -> +3,210. Meal out (Turkish grill) came to 2,640 against a ~1,300 budget: the chips (~1,040) and the second portion did it. Protein 241 g ends the run of sub-140 days. Third overeat day running and each bigger (3,457 -> 4,006 -> 4,960): binge-restrict flag, low days paused to 22 Jan.",
+      "items": [
+        {
+          "time": "09:35",
+          "what": "Tesco Finest pork sausages, 2 grilled",
+          "kcal": 391,
+          "protein": 18,
+          "source": "food log (label)"
+        },
+        {
+          "time": "10:06",
+          "what": "Warburtons seeded bread, 2 slices + butter + BBQ sauce",
+          "kcal": 287,
+          "protein": 9,
+          "source": "food log (label)"
+        },
+        {
+          "time": "12:57",
+          "what": "Greggs steak bake + 1 slice pepperoni pizza",
+          "kcal": 685,
+          "protein": 26,
+          "source": "food log (note)"
+        },
+        {
+          "time": "16:34",
+          "what": "Pom-Bear pack + 5 Gullon Zero Slimms digestives",
+          "kcal": 241,
+          "protein": 4,
+          "source": "food log (label)"
+        },
+        {
+          "time": "19:00",
+          "what": "Cheesy garlic bread slice + 1 slice bread",
+          "kcal": 256,
+          "protein": 10,
+          "source": "food log (note)"
+        },
+        {
+          "time": "19:02",
+          "what": "Peroni, 2 pints (alcohol, 4.6 units)",
+          "kcal": 460,
+          "protein": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "19:24",
+          "what": "Meal out: chicken shish ~400 g, 2 adana skewers, thick chips ~400 g, grill oil (2 portions, he said he had about double)",
+          "kcal": 2640,
+          "protein": 174,
+          "source": "food log (photo estimate)"
+        }
+      ]
     }
   ],
   "meals": [
@@ -726,6 +788,10 @@
     {
       "date": "2026-12-21",
       "kg": 85.85
+    },
+    {
+      "date": "2026-12-22",
+      "kg": 86.4
     }
   ],
   "waist": [
@@ -749,12 +815,17 @@
       "overCarriedOut": 1000
     }
   ],
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "trainingFlags": [
     {
       "date": "2026-12-16",
       "what": "Wednesday easy run felt really heavy; Thursday 17 Dec session skipped because of it (told Claude 21 Dec). Lower gym on 17 Dec also dropped (trap bar 110 -> 100).",
       "action": "Back-off (+200) not applied, Jack's call on 21 Dec: the week averaged ~3,110 vs 2,750, so the number wasn't limiting what he ate, and the heavy run came the day after the one low day (15 Dec, 2,280). Fix is fuelling around runs instead: no day under the number before a run, carbs 2-3 h before. If a run feels heavy again while intake is near the number, apply the +200 straight away."
     }
-  ]
+  ],
+  "lowDaysPaused": {
+    "from": "2026-12-22",
+    "until": "2027-01-22",
+    "reason": "Overeat days getting bigger three days running (19 Dec 3,457, 20 Dec 4,006, 21 Dec 4,960), with 6 drinking nights planned 22 Dec - 31 Dec. CLAUDE.md binge-restrict rule: stop low days for a month. The over balance is still tracked, but nothing is paid back with low days; the scale trend handles it."
+  }
 }
