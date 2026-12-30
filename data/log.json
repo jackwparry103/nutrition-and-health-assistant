@@ -711,6 +711,198 @@
           "source": "food log (photo estimate)"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "foodKcal": 2645,
+      "alcoholKcal": 1660,
+      "kcal": 4305,
+      "protein": 131,
+      "alcohol_units": 16.8,
+      "complete": true,
+      "overBalanceAfter": 4765,
+      "notes": "Closed 30 Dec (late: no session 25-29 Dec). 1,555 over. Pub crawl: 6 pints + BuzzBallz (Alcohol Tracker). Plan was ~5 pints. Five Guys delivery after; entry was stuck estimating, Claude estimated it from the screenshots on 30 Dec. Football day.",
+      "items": [
+        {
+          "time": "11:03",
+          "what": "Warburtons crumpets, 2 + butter",
+          "kcal": 294,
+          "protein": 6,
+          "source": "food log (label)"
+        },
+        {
+          "time": "14:01",
+          "what": "Chicken breast (1/3 of 4.5) + Ben's spicy Mexican rice + oil",
+          "kcal": 635,
+          "protein": 66,
+          "source": "food log (photo estimate)"
+        },
+        {
+          "time": "14:08",
+          "what": "Pom-Bear pack",
+          "kcal": 66,
+          "protein": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "17:48",
+          "what": "PizzaExpress American pizza, 1 slice",
+          "kcal": 150,
+          "protein": 6,
+          "source": "food log (note)"
+        },
+        {
+          "time": "23:01",
+          "what": "Five Guys Bacon Burger + Little Cajun Fries + sauces (Uber Eats, menu kcal)",
+          "kcal": 1500,
+          "protein": 52,
+          "source": "food log (label, estimated by Claude 30 Dec)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "foodKcal": 2669,
+      "alcoholKcal": 1640,
+      "kcal": 4309,
+      "protein": 94,
+      "alcohol_units": 17.5,
+      "complete": true,
+      "overBalanceAfter": 6324,
+      "notes": "Closed 30 Dec (late: no session 25-29 Dec). 1,559 over. Drinks: 5 pints, 2 double vodka + mixer, double whiskey (17.5 units), the night before the Thursday 24 Dec session. Claude fixed 'French fries' to the crisps on 30 Dec (was a 420 kcal portion of chips, twice). Food after drinking ~1,258 kcal (01:37-01:59). Assumed the 01:59 crisps were extra, not a recount.",
+      "items": [
+        {
+          "time": "12:24",
+          "what": "Crumpet + butter, Cheerios + milk, 2 Slimms, 2 choc rice cakes",
+          "kcal": 562,
+          "protein": 14,
+          "source": "food log (label)"
+        },
+        {
+          "time": "16:38",
+          "what": "5% beef mince (1/3 of 750 g) + Ben's spicy Mexican rice + oil",
+          "kcal": 635,
+          "protein": 57,
+          "source": "food log (note)"
+        },
+        {
+          "time": "16:44",
+          "what": "Quavers + Walkers French Fries crisps",
+          "kcal": 214,
+          "protein": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "01:37",
+          "what": "Quavers + Walkers French Fries crisps",
+          "kcal": 214,
+          "protein": 1,
+          "source": "food log (label)"
+        },
+        {
+          "time": "01:38",
+          "what": "Greggs air fried sausage roll",
+          "kcal": 300,
+          "protein": 11,
+          "source": "food log (note)"
+        },
+        {
+          "time": "01:39",
+          "what": "Seared bread, 2 slices + butter + jam",
+          "kcal": 362,
+          "protein": 9,
+          "source": "food log (note)"
+        },
+        {
+          "time": "01:59",
+          "what": "Quavers x3 + French Fries crisps",
+          "kcal": 382,
+          "protein": 1,
+          "source": "food log (label)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "foodKcal": 2515,
+      "alcoholKcal": 2140,
+      "kcal": 4655,
+      "protein": 166,
+      "alcohol_units": 22.4,
+      "complete": true,
+      "overBalanceAfter": 8229,
+      "notes": "Closed 30 Dec (late: no session 25-29 Dec). 1,905 over. Beers with his dad: 6 pints + double vodka + mixer + double whiskey tapped at 21:53, plus 2 pints typed with dinner, counted separately (if the 6 include those 2: 4,195 kcal / 17.8 units). Night not marked done.",
+      "items": [
+        {
+          "time": "09:50",
+          "what": "Warburtons seeded bread, 2 slices + butter",
+          "kcal": 312,
+          "protein": 9,
+          "source": "food log (photo estimate)"
+        },
+        {
+          "time": "09:52",
+          "what": "Milk chocolate rice cake",
+          "kcal": 60,
+          "protein": 1,
+          "source": "food log (note)"
+        },
+        {
+          "time": "12:48",
+          "what": "Greggs steak bake + pepperoni pizza slice",
+          "kcal": 685,
+          "protein": 26,
+          "source": "food log (note)"
+        },
+        {
+          "time": "12:49",
+          "what": "Quavers x2",
+          "kcal": 168,
+          "protein": 0,
+          "source": "food log (label)"
+        },
+        {
+          "time": "16:50",
+          "what": "5% beef mince + Ben's rice + oil",
+          "kcal": 635,
+          "protein": 57,
+          "source": "food log (note)"
+        },
+        {
+          "time": "16:50",
+          "what": "Peroni, 2 pints with dinner (alcohol, 4.6 units)",
+          "kcal": 460,
+          "protein": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "21:53",
+          "what": "Chicken breast (1/3 of 4) + rice + oil",
+          "kcal": 655,
+          "protein": 73,
+          "source": "food log (photo estimate)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "foodKcal": 5000,
+      "alcoholKcal": 0,
+      "kcal": 5000,
+      "protein": 160,
+      "alcohol_units": null,
+      "complete": true,
+      "overBalanceAfter": 10479,
+      "notes": "Closed 30 Dec (late: no session 25-29 Dec). 2,250 over. Typed 'Put today at 5,000 calories' at 03:41 on 26 Dec; the app saved 4,000, Claude set it to 5,000 on 30 Dec. Drinks not tapped or listed, so assumed inside the 5,000; units unknown. Protein 160 is a placeholder.",
+      "items": [
+        {
+          "time": "23:59",
+          "what": "Christmas Day, his own total (no breakdown)",
+          "kcal": 5000,
+          "protein": 160,
+          "source": "food log (his note)"
+        }
+      ]
     }
   ],
   "meals": [
@@ -792,6 +984,10 @@
     {
       "date": "2026-12-22",
       "kg": 86.4
+    },
+    {
+      "date": "2026-12-23",
+      "kg": 86.0
     }
   ],
   "waist": [
@@ -813,9 +1009,21 @@
       "change": null,
       "verdict": "Baseline week (first rate check Sun 3 Jan). Averaged 3,110 vs 2,750 (+360/day) over 6 logged days; Fri-Sun 2,717 over (Fri drinks 1,240 kcal, Sat chocolate, Sun 5 pints + extras 1,640 kcal). ~35 units. Logged every day including the bad ones. Balance 2,717 over at Sunday night: 1,000 carried into the week of 21 Dec (new carry rule, 21 Dec), 1,717 written off.",
       "overCarriedOut": 1000
+    },
+    {
+      "weekEnding": "2026-12-27",
+      "avgKg": 86.08,
+      "waistCm": null,
+      "avgKcal": 4646,
+      "avgProtein": 158,
+      "daysLogged": 5,
+      "weighInsLogged": 3,
+      "change": null,
+      "overCarriedOut": 1000,
+      "verdict": "Patchy, not judged: 3/7 weigh-ins (none after 23 Dec), 5/7 days logged (26-27 Dec missing), no Sunday review (silent 25-29 Dec). The 5 logged days averaged 4,646 vs 2,750, about 10,500 over in 5 days; 61+ units in 22-24 Dec alone. Weigh-ins stopped once the drinking started. Carry capped at 1,000, but low days are paused to 22 Jan so it isn't paid back."
     }
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-30",
   "trainingFlags": [
     {
       "date": "2026-12-16",
