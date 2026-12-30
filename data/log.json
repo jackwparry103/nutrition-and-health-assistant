@@ -6,15 +6,20 @@
     "provisional": false,
     "note": "7-day average of the first full week of weigh-ins, 15-21 Dec. maintenance(start-2, 33 km) = ~2,738, rounds to 2,750, so the number is unchanged."
   },
-  "dailyKcal": 2750,
+  "dailyKcal": 2950,
   "dailyKcalHistory": [
     {
       "date": "2026-12-15",
       "kcal": 2750,
       "reason": "start, formula at 84.55 kg (86.55 - 2) / 33 km = 2,750.5"
+    },
+    {
+      "date": "2026-12-30",
+      "kcal": 2950,
+      "reason": "Back-off +200 (safety rule: pain/niggle). Suspected shin stress fracture, told Claude 30 Dec; long run 27 Dec not done and no running until it's assessed. No deficit while a possible bone injury heals. Not running, so the formula puts maintenance near 2,400 (86 kg, 0 km) and this is probably a small surplus: deliberate. Number isn't cut, whatever the 3 Jan check says, until he's cleared and running again."
     }
   ],
-  "phase": "finding the level",
+  "phase": "finding the level (on hold: injury back-off)",
   "days": [
     {
       "date": "2026-12-15",
@@ -903,6 +908,86 @@
           "source": "food log (his note)"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "foodKcal": null,
+      "alcoholKcal": null,
+      "kcal": 4646,
+      "protein": 158,
+      "alcohol_units": null,
+      "complete": false,
+      "overBalanceAfter": 12375,
+      "notes": "Not logged (silent 26-29 Dec). Filled 30 Dec at the 21-25 Dec average (4,646 kcal / 158 g protein), at Jack's request. Food/drink split unknown.",
+      "items": [
+        {
+          "time": null,
+          "what": "Day not logged: 21-25 Dec average",
+          "kcal": 4646,
+          "protein": 158,
+          "source": "estimate (his request)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "foodKcal": null,
+      "alcoholKcal": null,
+      "kcal": 4646,
+      "protein": 158,
+      "alcohol_units": null,
+      "complete": false,
+      "overBalanceAfter": 14271,
+      "notes": "Not logged (silent 26-29 Dec). Filled 30 Dec at the 21-25 Dec average (4,646 kcal / 158 g protein), at Jack's request. Food/drink split unknown.",
+      "items": [
+        {
+          "time": null,
+          "what": "Day not logged: 21-25 Dec average",
+          "kcal": 4646,
+          "protein": 158,
+          "source": "estimate (his request)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "foodKcal": null,
+      "alcoholKcal": null,
+      "kcal": 4646,
+      "protein": 158,
+      "alcohol_units": null,
+      "complete": false,
+      "overBalanceAfter": 2896,
+      "notes": "Not logged (silent 26-29 Dec). Filled 30 Dec at the 21-25 Dec average (4,646 kcal / 158 g protein), at Jack's request. Food/drink split unknown.",
+      "items": [
+        {
+          "time": null,
+          "what": "Day not logged: 21-25 Dec average",
+          "kcal": 4646,
+          "protein": 158,
+          "source": "estimate (his request)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "foodKcal": null,
+      "alcoholKcal": null,
+      "kcal": 4646,
+      "protein": 158,
+      "alcohol_units": null,
+      "complete": false,
+      "overBalanceAfter": 4792,
+      "notes": "Not logged (silent 26-29 Dec). Filled 30 Dec at the 21-25 Dec average (4,646 kcal / 158 g protein), at Jack's request. Food/drink split unknown.",
+      "items": [
+        {
+          "time": null,
+          "what": "Day not logged: 21-25 Dec average",
+          "kcal": 4646,
+          "protein": 158,
+          "source": "estimate (his request)"
+        }
+      ]
     }
   ],
   "meals": [
@@ -1016,11 +1101,11 @@
       "waistCm": null,
       "avgKcal": 4646,
       "avgProtein": 158,
-      "daysLogged": 5,
+      "daysLogged": 7,
       "weighInsLogged": 3,
       "change": null,
       "overCarriedOut": 1000,
-      "verdict": "Patchy, not judged: 3/7 weigh-ins (none after 23 Dec), 5/7 days logged (26-27 Dec missing), no Sunday review (silent 25-29 Dec). The 5 logged days averaged 4,646 vs 2,750, about 10,500 over in 5 days; 61 units in 21-24 Dec alone. Weigh-ins stopped once the drinking started. Carry capped at 1,000, but low days are paused to 22 Jan so it isn't paid back."
+      "verdict": "Patchy, not judged: 3/7 weigh-ins (none after 23 Dec), 5/7 days really logged (26-27 Dec filled at the 21-25 average at his request), no Sunday review (silent 25-29 Dec). The 5 logged days averaged 4,646 vs 2,750, about 10,500 over in 5 days; 61 units in 21-24 Dec alone. Weigh-ins stopped once the drinking started. Carry capped at 1,000, but low days are paused to 22 Jan so it isn't paid back."
     }
   ],
   "updated": "2026-12-30",
@@ -1029,6 +1114,11 @@
       "date": "2026-12-16",
       "what": "Wednesday easy run felt really heavy; Thursday 17 Dec session skipped because of it (told Claude 21 Dec). Lower gym on 17 Dec also dropped (trap bar 110 -> 100).",
       "action": "Back-off (+200) not applied, Jack's call on 21 Dec: the week averaged ~3,110 vs 2,750, so the number wasn't limiting what he ate, and the heavy run came the day after the one low day (15 Dec, 2,280). Fix is fuelling around runs instead: no day under the number before a run, carbs 2-3 h before. If a run feels heavy again while intake is near the number, apply the +200 straight away."
+    },
+    {
+      "date": "2026-12-30",
+      "what": "Suspected shin stress fracture. Long run 27 Dec not done; no running since, until it's looked at. Thursday 24 Dec session: not confirmed.",
+      "action": "Back-off applied: 2,750 -> 2,950 (settings/current updated). No cuts while injured. Told him to get it assessed (GP/physio; imaging), stop football and impact, keep protein 150-170, calcium ~1,000 mg, NHS vitamin D 10 ug/day, and that heavy drinking slows bone healing."
     }
   ],
   "lowDaysPaused": {
