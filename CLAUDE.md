@@ -344,3 +344,10 @@ Neither tracker is in this repo. Both are claude.ai artifacts with a database, r
     and write `items`, totals and `status: "done"` back onto the entry. An entry stuck on `estimating` for more than a few
     minutes that already has sensible `items` (e.g. after a correction) just needs `status: "done"`.
   - He may still send photos in chat; log those to `data/log.json` as before, and don't count anything twice.
+- **Health dashboard** (https://claude.ai/artifact/HSYJJhRagv8xb64FiEsDaw), slug `852319e2-7ab1-4583-b53c-f1d2b94b95a0`.
+  Added 2 Jan at Jack's request: a Data-type dashboard of his Garmin (connector "Garmlink MCP", live in his browser:
+  sleep, resting HR, HRV, readiness, Body Battery, steps, activities) plus a weight/food/drink section from a file.
+  - **Every Sunday review**, refresh that file: `python3 scripts/dashboard_trackers.py data/log.json <out>.json`,
+    `upload_asset` it, then point `datasets/trackers` at the new `/_blob/<id>` with a new `updated.at`.
+  - Use the Garmin data in Sunday reviews for the back-off rules (sleep worse, resting HR up, HRV down), but don't
+    treat one Garmin number as a trigger on its own; ask him how the session felt.
