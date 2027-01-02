@@ -988,6 +988,81 @@
           "source": "estimate (his request)"
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "foodKcal": 4095,
+      "alcoholKcal": 550,
+      "kcal": 4645,
+      "protein": 185,
+      "alcohol_units": 10,
+      "complete": true,
+      "overBalanceAfter": null,
+      "notes": "Closed 2 Jan. New Year's Eve: 1,695 over 2,950. 5 double whiskeys (2 tapped + 3 typed). Low days paused, so no balance kept.",
+      "items": [
+        {
+          "time": "09:53",
+          "what": "2 brioche buns, bacon (3 rashers), BBQ sauce",
+          "kcal": 640,
+          "protein": 23,
+          "source": "food log (note)"
+        },
+        {
+          "time": "13:46",
+          "what": "Chicken breast + basmati rice + sweet potato/potato fries + oil",
+          "kcal": 1005,
+          "protein": 76,
+          "source": "food log (photo estimate)"
+        },
+        {
+          "time": "evening",
+          "what": "Tesco meal deal, curry chips, half-pound cheeseburger (logged 1 Jan)",
+          "kcal": 2450,
+          "protein": 86,
+          "source": "food log (note)"
+        },
+        {
+          "time": "evening",
+          "what": "Double whiskeys x3 typed (alcohol, 6 units)",
+          "kcal": 330,
+          "protein": 0,
+          "source": "food log (note)"
+        },
+        {
+          "time": "18:42",
+          "what": "Double whiskeys x2 tapped (alcohol, 4 units)",
+          "kcal": 220,
+          "protein": 0,
+          "source": "alcohol tracker"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "foodKcal": 2000,
+      "alcoholKcal": 0,
+      "kcal": 2000,
+      "protein": 81,
+      "alcohol_units": 0,
+      "complete": false,
+      "overBalanceAfter": null,
+      "notes": "Provisional: only two entries, both logged at 15:56 (katsu curry with rice and chips 1,270; bacon brioche + Cheerios 730). Nothing after 16:00: asked Jack 2 Jan whether anything is missing.",
+      "items": [
+        {
+          "time": "15:56",
+          "what": "Yum Cha chicken katsu curry, rice, chips",
+          "kcal": 1270,
+          "protein": 50,
+          "source": "food log (note)"
+        },
+        {
+          "time": "15:57",
+          "what": "Bacon brioche + large bowl of Cheerios",
+          "kcal": 730,
+          "protein": 31,
+          "source": "food log (note)"
+        }
+      ]
     }
   ],
   "meals": [
@@ -1073,6 +1148,14 @@
     {
       "date": "2026-12-23",
       "kg": 86.0
+    },
+    {
+      "date": "2026-12-31",
+      "kg": 87.8
+    },
+    {
+      "date": "2027-01-02",
+      "kg": 87.2
     }
   ],
   "waist": [
@@ -1108,7 +1191,7 @@
       "verdict": "Patchy, not judged: 3/7 weigh-ins (none after 23 Dec), 5/7 days really logged (26-27 Dec filled at the 21-25 average at his request), no Sunday review (silent 25-29 Dec). The 5 logged days averaged 4,646 vs 2,750, about 10,500 over in 5 days; 61 units in 21-24 Dec alone. Weigh-ins stopped once the drinking started. Carry capped at 1,000, but low days are paused to 22 Jan so it isn't paid back."
     }
   ],
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "trainingFlags": [
     {
       "date": "2026-12-16",
@@ -1119,6 +1202,11 @@
       "date": "2026-12-30",
       "what": "Suspected shin stress fracture. Long run 27 Dec not done; no running since, until it's looked at. Thursday 24 Dec session: not confirmed.",
       "action": "Back-off applied: 2,750 -> 2,950 (settings/current updated). No cuts while injured. Told him to get it assessed (GP/physio; imaging), stop football and impact, keep protein 150-170, calcium ~1,000 mg, NHS vitamin D 10 ug/day, and that heavy drinking slows bone healing."
+    },
+    {
+      "date": "2027-01-02",
+      "what": "Shin was shin splints, not a stress fracture (Jack, 2 Jan). New running shoes (old ones blamed) and a calf/shin sleeve. First run back 2 Jan: 3.27 km at 5:25/km, avg HR 118 (Garmin). Garmin watch connected to Claude (Garmlink MCP) from 27 Dec.",
+      "action": "Back-off number (2,950) stays until a week of pain-free running, then back to 2,750 (about 9 Jan) and the weekly rules resume. W/E 3 Jan can't be judged: 3 weigh-ins at most."
     }
   ],
   "lowDaysPaused": {
